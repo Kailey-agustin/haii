@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> Q1 Drill 2 </title>
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+			background-color: #dbd0c1;
+		}
+		h1 {
+			text-align: center;
+		}
+		form {
+			background-color: lightblue;
+			padding: 10px;
+			border: 1px solid #ccc;
+			width: 400px;
+			margin: auto;
+		}
+		label {
+			display: block;
+			margin-top: 8px;
+		}
+	</style>
+		
+</head>
+<body>
+
+    <h1> Music Reccomendation Form</h1>
+    <p style="text-align:center ;"> Fill out this form to share your favorite music </p>
+
+<form>
+	<label> Name : </label>
+    <input type="text" name="name">
+
+    <label> Email : </label>
+    <input type="email" name="email">
+
+    <label> Age : </label>
+    <input type="nuber" name="age">
+
+    <h2> Why do you recommend it?</h2>
+    <textarea rows="5"></textarea>
+
+    <h2> Genre (Select all that apply) </h2>
+    <input type="checkbox" name="genre" value="Pop"> Pop Music
+    <input type="checkbox" name="genre" value="KPop"> KPop
+    <input type="checkbox" name="genre" value="Jazz"> Jazz
+    <input type="checkbox" name="genre" value="Rock"> Rock
+    <input type="checkbox" name="genre" value="R&B"> R&B
+    
+    <h2> Rate the Music</h2>
+    <input type="radio" name="rate" value="1"> 1
+    <input type="radio" name="rate" value="2"> 2
+    <input type="rsdio" name="rate" value="3"> 3
+    <input type="radio" name="rate" value="4"> 4
+    <input type="radio" name="rate" value="5"> 5
+
+    <label> Where did you hear it? </label>
+    <select name="source">
+    	<option> Select </option>
+    	<option> Social Media </option>
+    	<option> Friends </option>
+    	<option> Youtube </option>
+    	<option> Others </option>
+ </select>
+
+ <br>
+ <input type="submit" value=" Submit " class="submit-btn">
+
+</form>
+
+
+
+
+
+</body>
+</html>
